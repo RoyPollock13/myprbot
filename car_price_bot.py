@@ -8,7 +8,7 @@ from io import StringIO
 
 # ====== Налаштування ======
 BOT_TOKEN = "8366282228:AAH0b-ClNH3dV2c65n9d969vzMXqMa02eXE"
-SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQFLH6UtUs7Z2nGFV_EApgZybGhjeFOBsulhQ8ugRZ_2mcH-Vx1U_abvGjQNXuQdNwcQtuRPUQ-pclr/pub?gid=1355913644&single=true&output=csv"
+SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTV9nyfDP5z2PY7fVxqrMn60NLmEYcqj0hepUctWQ8WHCsUFH-2h1OwJN-yLWmlEh5qUmd0DP7rmoSP/pub?output=csv"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
